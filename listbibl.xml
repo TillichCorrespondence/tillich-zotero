@@ -16,6 +16,46 @@
   <text>
     <body>
       <listBibl>
+        <biblStruct type="bookSection" xml:id="tillich__J8LRMQ7Y" corresp="http://zotero.org/groups/5701116/items/J8LRMQ7Y" n="Tillich, Der Begriff des christlichen Volkes, 1999">
+          <analytic>
+            <title level="a">Der Begriff des christlichen Volkes</title>
+            <author>
+              <forename>Paul</forename>
+              <surname>Tillich</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Religion, Gesellschaft, Kultur I (EW X)</title>
+            <editor>
+              <forename>Erdmann</forename>
+              <surname>Sturm</surname>
+            </editor>
+            <imprint>
+              <pubPlace>Berlin/New York</pubPlace>
+              <biblScope unit="page">114–126</biblScope>
+              <date>1999</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+        <biblStruct type="bookSection" xml:id="tillich__CRFS4FJS" corresp="http://zotero.org/groups/5701116/items/CRFS4FJS" n="Dorner, Das Princip unserer Kirche nach dem inneren Verhältniß der materialen und f..., 1883">
+          <analytic>
+            <title level="a">Das Princip unserer Kirche nach dem inneren Verhältniß der materialen und formalen Seite desselben zu einander</title>
+            <author>
+              <forename>Isaak August</forename>
+              <surname>Dorner</surname>
+            </author>
+          </analytic>
+          <monogr>
+            <title level="m">Gesammelte Schriften aus dem Gebiet der systematischen Theologie, Exegese und Geschichte</title>
+            <idno type="callNumber">BV-Nummer: BV009095528, RVK-Notation: BW 32504</idno>
+            <imprint>
+              <pubPlace>Berlin</pubPlace>
+              <biblScope unit="page">48–152</biblScope>
+              <publisher>Wilhelm Hertz</publisher>
+              <date>1883</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
         <biblStruct type="book" xml:id="tillich__HPACZXGM" corresp="http://zotero.org/groups/5701116/items/HPACZXGM" n="Reichsarchiv Potsdam (Hg.), Die Operationen des Jahres 1915. 3. Teil: Die Ereignisse im Westen und auf ..., 1933">
           <monogr>
             <title level="m">Die Operationen des Jahres 1915. 3. Teil: Die Ereignisse im Westen und auf dem Balkan vom Sommer bis zum Jahresschluß</title>
@@ -94,25 +134,6 @@
               <pubPlace>Leipzig</pubPlace>
               <publisher>Der Tempel</publisher>
               <date>1914</date>
-            </imprint>
-          </monogr>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="tillich__CRFS4FJS" corresp="http://zotero.org/groups/5701116/items/CRFS4FJS" n="Dorner, Das Princip unserer Kirche nach dem inneren Verhältniß der materialen und f..., 1883">
-          <analytic>
-            <title level="a">Das Princip unserer Kirche nach dem inneren Verhältniß der materialen und formalen Seite desselben zu einander</title>
-            <author>
-              <forename>Isaak August</forename>
-              <surname>Dorner</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Gesammelte Schriften aus dem Gebiet der systematischen Theologie, Exegese und Geschichte</title>
-            <idno type="callNumber">BV-Nummer: BV009095528, RVK-Notation: BW 32504</idno>
-            <imprint>
-              <pubPlace>Berlin</pubPlace>
-              <biblScope unit="page">48-152</biblScope>
-              <publisher>Wilhelm Hertz</publisher>
-              <date>1883</date>
             </imprint>
           </monogr>
         </biblStruct>
@@ -14854,27 +14875,6 @@ GESAMMELTEN WERKEN VON PAUL TILLICH, Bd. X)</title>
             </author>
             <imprint>
               <date>1929</date>
-            </imprint>
-          </monogr>
-        </biblStruct>
-        <biblStruct type="bookSection" xml:id="tillich__J8LRMQ7Y" corresp="http://zotero.org/groups/5701116/items/J8LRMQ7Y" n="Tillich, Der Begriff des christlichen Volkes, 1999">
-          <analytic>
-            <title level="a">Der Begriff des christlichen Volkes</title>
-            <author>
-              <forename>Paul</forename>
-              <surname>Tillich</surname>
-            </author>
-          </analytic>
-          <monogr>
-            <title level="m">Religion, Gesellschaft, Kultur I (EW X)</title>
-            <editor>
-              <forename>Erdmann</forename>
-              <surname>Sturm</surname>
-            </editor>
-            <imprint>
-              <pubPlace>Berlin/New York</pubPlace>
-              <biblScope unit="page">114-126</biblScope>
-              <date>1999</date>
             </imprint>
           </monogr>
         </biblStruct>
