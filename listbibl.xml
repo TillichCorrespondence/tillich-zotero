@@ -16,6 +16,19 @@
   <text>
     <body>
       <listBibl>
+        <biblStruct type="book" xml:id="tillich__Y32NK86M" corresp="http://zotero.org/groups/5701116/items/Y32NK86M" n="Sauer, Abendländische Entscheidung. Arischer Mythus und christliche Wirklichkeit., None">
+          <monogr>
+            <title level="m">Abendländische Entscheidung. Arischer Mythus und christliche Wirklichkeit.</title>
+            <author>
+              <forename>Hermann</forename>
+              <surname>Sauer</surname>
+            </author>
+            <imprint>
+              <pubPlace>Leipzig</pubPlace>
+              <date/>
+            </imprint>
+          </monogr>
+        </biblStruct>
         <biblStruct type="bookSection" xml:id="tillich__J8LRMQ7Y" corresp="http://zotero.org/groups/5701116/items/J8LRMQ7Y" n="Tillich, Der Begriff des christlichen Volkes, 1999">
           <analytic>
             <title level="a">Der Begriff des christlichen Volkes</title>
