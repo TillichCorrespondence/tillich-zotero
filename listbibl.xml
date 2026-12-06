@@ -16,6 +16,53 @@
   <text>
     <body>
       <listBibl>
+        <biblStruct type="book" xml:id="tillich__R3ZDCQJA" corresp="http://zotero.org/groups/5701116/items/R3ZDCQJA" n="Cron, Geschichte des Deutschen Heeres im Weltkriege 1914–1918, 1937">
+          <monogr>
+            <title level="m">Geschichte des Deutschen Heeres im Weltkriege 1914–1918</title>
+            <author>
+              <forename>Hermann</forename>
+              <surname>Cron</surname>
+            </author>
+            <imprint>
+              <pubPlace>Berlin</pubPlace>
+              <biblScope unit="volume">Band V der "Geschichte der Königlichen Preußischen Armee und des Reichsheeres" von Curt Jany</biblScope>
+              <publisher>Siegismund</publisher>
+              <date>1937</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+        <biblStruct type="book" xml:id="tillich__QCZ8QL3U" corresp="http://zotero.org/groups/5701116/items/QCZ8QL3U" n="Ferber, Die Seidels: Geschichte einer bürgerlichen Familie 1811 – 1977, 1979">
+          <monogr>
+            <title level="m">Die Seidels: Geschichte einer bürgerlichen Familie 1811 – 1977</title>
+            <author>
+              <forename>Christian</forename>
+              <surname>Ferber</surname>
+            </author>
+            <imprint>
+              <pubPlace>Stuttgart</pubPlace>
+              <publisher>Deutsche Verlags-Anstalt</publisher>
+              <date>1979</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+        <biblStruct type="book" xml:id="tillich__A4XZ2V3B" corresp="http://zotero.org/groups/5701116/items/A4XZ2V3B" n="Tillich, Berliner Vorlesungen I (1919–1920). Hg. und mit einer historischen Einleitu..., 2001">
+          <monogr>
+            <title level="m">Berliner Vorlesungen I (1919–1920). Hg. und mit einer historischen Einleitung versehen von Erdmann Sturm</title>
+            <author>
+              <forename>Paul</forename>
+              <surname>Tillich</surname>
+            </author>
+            <imprint>
+              <pubPlace>Berlin, New York</pubPlace>
+              <publisher>De Gruyter, Evangelisches Verlagswerk</publisher>
+              <date>2001</date>
+            </imprint>
+          </monogr>
+          <series>
+            <title level="s">Ergänzungs- und Nachlassbände zu den Gesammelten Werken von Paul Tillich</title>
+            <biblScope unit="volume">Band XII</biblScope>
+          </series>
+        </biblStruct>
         <biblStruct type="book" xml:id="tillich__Y32NK86M" corresp="http://zotero.org/groups/5701116/items/Y32NK86M" n="Sauer, Abendländische Entscheidung. Arischer Mythus und christliche Wirklichkeit., None">
           <monogr>
             <title level="m">Abendländische Entscheidung. Arischer Mythus und christliche Wirklichkeit.</title>
@@ -2463,21 +2510,6 @@ Ausgewählte Dokumente und Fotos des Bundesarchivs zur Unterzeichnung des Friede
             </imprint>
           </monogr>
         </biblStruct>
-        <biblStruct type="book" xml:id="tillich__R3ZDCQJA" corresp="http://zotero.org/groups/5701116/items/R3ZDCQJA" n="Cron, Geschichte des Deutschen Heeres im Weltkriege 1914-1918, 1937">
-          <monogr>
-            <title level="m">Geschichte des Deutschen Heeres im Weltkriege 1914-1918</title>
-            <author>
-              <forename>Hermann</forename>
-              <surname>Cron</surname>
-            </author>
-            <imprint>
-              <pubPlace>Berlin</pubPlace>
-              <biblScope unit="volume">Band V der "Geschichte der Königlichen Preußischen Armee und des Reichsheeres" von Curt Jany</biblScope>
-              <publisher>Siegismund</publisher>
-              <date>1937</date>
-            </imprint>
-          </monogr>
-        </biblStruct>
         <biblStruct type="book" xml:id="tillich__7CNZ4DBG" corresp="http://zotero.org/groups/5701116/items/7CNZ4DBG" n="Tillich, Vorlesung über Hegel (Frankfurt 1931/32), 1995">
           <monogr>
             <title level="m">Vorlesung über Hegel (Frankfurt 1931/32)</title>
@@ -3777,20 +3809,6 @@ Ausgewählte Dokumente und Fotos des Bundesarchivs zur Unterzeichnung des Friede
               <biblScope unit="chapter">44–70</biblScope>
               <publisher>Penn Press</publisher>
               <date>1944</date>
-            </imprint>
-          </monogr>
-        </biblStruct>
-        <biblStruct type="book" xml:id="tillich__QCZ8QL3U" corresp="http://zotero.org/groups/5701116/items/QCZ8QL3U" n="Ferber, Die Seidels: Geschichte einer bürgerlichen Familie 1811 - 1977, 1979">
-          <monogr>
-            <title level="m">Die Seidels: Geschichte einer bürgerlichen Familie 1811 - 1977</title>
-            <author>
-              <forename>Christian</forename>
-              <surname>Ferber</surname>
-            </author>
-            <imprint>
-              <pubPlace>Stuttgart</pubPlace>
-              <publisher>Deutsche Verlags-Anstalt</publisher>
-              <date>1979</date>
             </imprint>
           </monogr>
         </biblStruct>
@@ -6376,24 +6394,6 @@ Zur Topographie der „geistigen Geselligkeit“ eines „Weltdorfes“: 1850–
           <series>
             <title level="s">Ergänzungs- und Nachlassbände zu den Gesammelten Werken von Paul TiIllich</title>
             <biblScope unit="volume">Band X</biblScope>
-          </series>
-        </biblStruct>
-        <biblStruct type="book" xml:id="tillich__A4XZ2V3B" corresp="http://zotero.org/groups/5701116/items/A4XZ2V3B" n="Tillich, Berliner Vorlesungen I (1919-1920). Hg. und mit einer historischen Einleitu..., 2001">
-          <monogr>
-            <title level="m">Berliner Vorlesungen I (1919-1920). Hg. und mit einer historischen Einleitung versehen von Erdmann Sturm</title>
-            <author>
-              <forename>Paul</forename>
-              <surname>Tillich</surname>
-            </author>
-            <imprint>
-              <pubPlace>Berlin, New York</pubPlace>
-              <publisher>De Gruyter, Evangelisches Verlagswerk</publisher>
-              <date>2001</date>
-            </imprint>
-          </monogr>
-          <series>
-            <title level="s">Ergänzungs- und Nachlassbände zu den Gesammelten Werken von Paul Tillich</title>
-            <biblScope unit="volume">Band XII</biblScope>
           </series>
         </biblStruct>
         <biblStruct type="book" xml:id="tillich__DHQTCG8Z" corresp="http://zotero.org/groups/5701116/items/DHQTCG8Z" n="Tillich, Mystik und Schuldbewußtsein in Schellings philosophischer Entwicklung, 1912">
