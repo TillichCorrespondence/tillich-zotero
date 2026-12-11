@@ -16,6 +16,34 @@
   <text>
     <body>
       <listBibl>
+        <biblStruct type="book" xml:id="tillich__SWDJMWPM" corresp="http://zotero.org/groups/5701116/items/SWDJMWPM" n="Kierkegaard, Philosophical Fragments, or, A Fragment of Philosophy, 1936">
+          <monogr>
+            <title level="m">Philosophical Fragments, or, A Fragment of Philosophy</title>
+            <author>
+              <forename>Søren</forename>
+              <surname>Kierkegaard</surname>
+            </author>
+            <imprint>
+              <pubPlace>Princeton</pubPlace>
+              <publisher>Princeton University Press</publisher>
+              <date>1936</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
+        <biblStruct type="book" xml:id="tillich__7GB8VIXQ" corresp="http://zotero.org/groups/5701116/items/7GB8VIXQ" n="Kierkegaard, Kierkegaard’s Concluding Unscientific Postscript, 1953">
+          <monogr>
+            <title level="m">Kierkegaard’s Concluding Unscientific Postscript</title>
+            <author>
+              <forename>Søren</forename>
+              <surname>Kierkegaard</surname>
+            </author>
+            <imprint>
+              <pubPlace>Princeton</pubPlace>
+              <publisher>Princeton University Press</publisher>
+              <date>1953</date>
+            </imprint>
+          </monogr>
+        </biblStruct>
         <biblStruct type="book" xml:id="tillich__R3ZDCQJA" corresp="http://zotero.org/groups/5701116/items/R3ZDCQJA" n="Cron, Geschichte des Deutschen Heeres im Weltkriege 1914–1918, 1937">
           <monogr>
             <title level="m">Geschichte des Deutschen Heeres im Weltkriege 1914–1918</title>
